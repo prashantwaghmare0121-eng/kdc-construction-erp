@@ -4,10 +4,9 @@ from alembic import context
 
 from app.core.config import settings
 from app.database.base import Base
+import app.models  # Ensures all SQLAlchemy models are registered on Base.metadata
 
 config = context.config
-
-# Inject DATABASE_URL dynamically from .env via Pydantic settings
 config.set_main_option("sqlalchemy.url", settings.DATABASE_URL)
 
 if config.config_file_name is not None:
