@@ -1,0 +1,28 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Environment & Secrets (NEVER commit these)
+.env
+.env.local
+.env.*.local
+
+# Node & Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+npm-debug.log*
+
+# IDEs & OS Files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Uploaded local media/documents during dev
+backend/uploads/*
+!backend/uploads/.gitkeep
