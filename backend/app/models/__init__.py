@@ -7,6 +7,16 @@ from app.models.material import (
     MaterialRequestItem,
     ApprovalLog,
 )
+from app.models.procurement import (
+    Supplier,
+    PurchaseOrder,
+    PurchaseOrderItem,
+    Delivery,
+    DeliveryItem,
+    SiteInventory,
+    InventoryTransaction,
+    MaterialTransfer,
+)
 
 __all__ = [
     "Role",
@@ -19,4 +29,12 @@ __all__ = [
     "MaterialRequest",
     "MaterialRequestItem",
     "ApprovalLog",
+    "Supplier",
+    "PurchaseOrder",
+    "PurchaseOrderItem",
+    "Delivery",
+    "DeliveryItem",
+    "SiteInventory",
+    "InventoryTransaction",
+    "MaterialTransfer",
 ]
