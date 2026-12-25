@@ -3,17 +3,19 @@ from sqlalchemy.orm import Session
 from sqlalchemy import text
 from app.core.config import settings
 from app.database.connection import get_db
-from app.routers import auth, projects, sites
+from app.routers import auth, projects, sites, materials, material_requests
 
 app = FastAPI(
     title=settings.APP_NAME,
-    version="0.3.0",
+    version="0.4.0",
     description="Centralized Construction Operations & Management API for Konark Darshan Constructions Pvt. Ltd."
 )
 
 app.include_router(auth.router)
 app.include_router(projects.router)
 app.include_router(sites.router)
+app.include_router(materials.router)
+app.include_router(material_requests.router)
 
 @app.get("/", tags=["Root"])
 def read_root():
