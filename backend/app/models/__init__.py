@@ -17,6 +17,12 @@ from app.models.procurement import (
     InventoryTransaction,
     MaterialTransfer,
 )
+from app.models.operations import (
+    DailyProgressReport,
+    Worker,
+    Attendance,
+    SiteExpense,
+)
 
 __all__ = [
     "Role",
@@ -37,4 +43,8 @@ __all__ = [
     "SiteInventory",
     "InventoryTransaction",
     "MaterialTransfer",
+    "DailyProgressReport",
+    "Worker",
+    "Attendance",
+    "SiteExpense",
 ]
