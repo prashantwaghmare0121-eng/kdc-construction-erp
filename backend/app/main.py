@@ -3,21 +3,21 @@ from sqlalchemy.orm import Session
 from sqlalchemy import text
 from app.core.config import settings
 from app.database.connection import get_db
-from app.routers import auth
+from app.routers import auth, projects, sites
 
 app = FastAPI(
     title=settings.APP_NAME,
-    version="0.2.0",
+    version="0.3.0",
     description="Centralized Construction Operations & Management API for Konark Darshan Constructions Pvt. Ltd."
 )
 
 app.include_router(auth.router)
-
+app.include_router(projects.router)
+app.include_router(sites.router)
 
 @app.get("/", tags=["Root"])
 def read_root():
     return {"message": "Welcome to KDC Construction Management API", "docs": "/docs"}
-
 
 @app.get("/health", tags=["Health"])
 def health_check(db: Session = Depends(get_db)):
